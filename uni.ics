@@ -1310,9 +1310,17 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 DTSTAMP:20261109T083827Z
 UID:comp3500-recorded-presentation-due-20261208@hkmu
-DESCRIPTION:Time TBC. Lecturer course chat 11 October: recorded presentatio
- n\, report and final logbook due on or before 8 December. Confirm submissi
- on portal when announced.
+DESCRIPTION:Submission-portal confirmation. Dr Ndudi Okechukwu Ezeamuzie <n
+ ezeamuz@hkmu.edu.hk>\, 'Software Engineering: Project Report\, Presentatio
+ n and Logbook Submission'\, Sun 29 Nov 2026 15:09 HKT. Verbatim: 'The subm
+ ission portal for the Project Report\, Project Presentation\, and Individu
+ al Logbook is now open.' / 'To submit\, please check Project Report\, Pres
+ entation and Logbook Submission in OLE's Assignment File' / 'Deadline: Dec
+  8\, 2026.' / 'Note: All students are required to submit.' The portal is o
+ pen and the date is now confirmed by the lecturer\; no clock time is print
+ ed\, so this stays an all-day marker. Earlier source: lecturer course chat
+  11 Oct 2026 said the recorded presentation\, report and final logbook are
+  due on or before 8 December.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
