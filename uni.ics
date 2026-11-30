@@ -1563,4 +1563,18 @@ DESCRIPTION:Exam tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:elec3250-task-marks-query-due-20261203@hkmu
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ELEC 3250SEF Task 1 & 2 marks - DUE Thu 3 Dec (query window)
+DESCRIPTION:Task 1 and Task 2 of ELEC 3250SEF (Prof Alan Yeung\, 20 marks e
+ ach) released on OLE. Dr Yan Fan\, ELEC 3250SEF Task 1 and Task 2 marks re
+ leased\, 30 Nov 2026 10:39 HKT\, verbatim: If you have any problem\, pleas
+ e send an email to Prof Alan Yeung by this Thursday (3 Dec). No clock time
+  printed\; window closes Thu 3 Dec. He queries it himself if he disagrees 
+ with a mark.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
