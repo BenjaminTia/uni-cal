@@ -1408,15 +1408,30 @@ DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:HKMU course evaluation surveys (2026 Autumn) - DUE Sun 6 Dec
-DESCRIPTION:HKMU Registry (regsurvey@hkmu.edu.hk)\, “Submit your course e
- valuation survey to win a souvenir 回答學科評估問卷，贏取紀念
- 品”\, received 16 Nov 2026 09:01 HKT. Verbatim: “Please take a few mi
- nutes to complete and submit the questionnaire online using your PC or mob
- ile phone through the link below on or before 6 December 2026.” One ques
- tionnaire per course\; each completed survey is one lucky-draw entry for 1
- 0 prizes\, draw held Jan 2027 with winners announced end of Jan. Voluntary
- \, and no closing hour is printed\, so the time is TBC. The mail carries t
- he Registry survey-portal link\; completing the surveys is his.
+DESCRIPTION:HKMU Registry (regsurvey@hkmu.edu.hk)\, "Submit your course eva
+ luation survey to win a souvenir 回答學科評估問卷，贏取紀念
+ 品
+ "\, received 16 Nov 2026 09:01 HKT. Verbatim: "Please take a few minutes t
+ o
+  complete and submit the questionnaire online using your PC or mobile phon
+ e
+  through the link below on or before 6 December 2026." One questionnaire p
+ e
+ r course\; each completed survey is one lucky-draw entry for 10 prizes\, d
+ r
+ aw held Jan 2027. Update: Registry's course-specific notice for UNI 1002AB
+ W
+  (regsurvey@hkmu.edu.hk\, "UNI 1002ABW - Submit your course evaluation sur
+ v
+ ey to win a souvenir"\, received 1 Dec 2026 16:01 HKT) says verbatim "on o
+ r
+  before 20 December 2026"\, so that one course's form stays open two weeks
+  
+ past the general date. This marker therefore stays on the earlier 6 Decemb
+ e
+ r date and UNI 1002ABW may be done up to 20 December. Voluntary\; no closi
+ n
+ g hour is printed\, so the time is TBC. Completing the surveys is his.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1575,6 +1590,25 @@ DESCRIPTION:Task 1 and Task 2 of ELEC 3250SEF (Prof Alan Yeung\, 20 marks e
  e send an email to Prof Alan Yeung by this Thursday (3 Dec). No clock time
   printed\; window closes Thu 3 Dec. He queries it himself if he disagrees 
  with a mark.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:comp3500-a1-marks-query-20261201@hkmu
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:COMP 3500SEF Assignment 1 marks query - DUE Tue 1 Dec (23:59)
+DESCRIPTION:Dr Ndudi Okechukwu Ezeamuzie (nezeamuz@hkmu.edu.hk)\\\, "Softwa
+ re Engineering: Assignment 1 (Requirement Engineering) - Released"\\\, rec
+ eived 30 Nov 2026 20:46 HKT. Verbatim: "You can check your Assignment1 Sco
+ re in OLE." / "The score can be viewed from the "Assignment 1 - Requiremen
+ t Engineering" in Assignment Files" / "It may take some hours for the scor
+ es to sync in OLE. In some cases\, you may have to wait until tomorrow." /
+  "If you have any question about your score\, please contact me and explai
+ n your concerns before 23:59 on Dec 1\, 2026. No further action will be ta
+ ken after this deadline." So the marks themselves are informational\\\; th
+ is marker is the query window only\\\, and it closes at 23:59 tonight\\\, 
+ 1 Dec 2026. Contacting him about a mark is his.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
