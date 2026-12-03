@@ -1612,16 +1612,28 @@ DESCRIPTION:Dr Ndudi Okechukwu Ezeamuzie (nezeamuz@hkmu.edu.hk)\\\, "Softwa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:comp3500-presentation-recording-20261203@hkmu
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:COMP 3500SEF presentation recording - Thu 3 Dec 15:00 start
-DESCRIPTION:Group 9 Team A records the MU Bites project presentation. Start
-  15:00 per the leader's message of 2 Dec 2026\; the end time is not stated
- . Benjamin presents section 1\, Introduction and Overview. Deck: MU-Bites-
- Project-Presentation v2\, 12 slides. Source: group chat forwarded by Benja
- min\, 2 Dec 2026.
-TRANSP:TRANSPARENT
+SUMMARY:COMP 3500SEF presentation recording (Group 9 Team A) 1500-1700
+DTSTART;TZID=Asia/Hong_Kong:20261204T150000
+DTEND;TZID=Asia/Hong_Kong:20261204T170000
+DTSTAMP:20261203T104638Z
+UID:comp3500-presentation-recording-20261204@hkmu
+LOCATION:Online\, link from the group chat
+DESCRIPTION:Group records the MU Bites project presentation. The 28 Nov pol
+ l put the slot at 4 Dec (Fri) after 3:00pm with 7 votes\; the leader's 2 D
+ ec message said 3:00pm tomorrow\, which read as Thu 3 Dec. The Thu all-day
+  marker was removed in favour of this slot. Start 15:00\, end to confirm w
+ ith the group. Benjamin presents section 1\, Introduction and Overview. De
+ ck is Canva canva.link/gdvlm18n517ae4a\; script is the one-page PDF in _co
+ mp3500.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
 END:VEVENT
 END:VCALENDAR
