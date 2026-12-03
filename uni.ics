@@ -1611,4 +1611,17 @@ DESCRIPTION:Dr Ndudi Okechukwu Ezeamuzie (nezeamuz@hkmu.edu.hk)\\\, "Softwa
  1 Dec 2026. Contacting him about a mark is his.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:comp3500-presentation-recording-20261203@hkmu
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:COMP 3500SEF presentation recording - Thu 3 Dec 15:00 start
+DESCRIPTION:Group 9 Team A records the MU Bites project presentation. Start
+  15:00 per the leader's message of 2 Dec 2026\; the end time is not stated
+ . Benjamin presents section 1\, Introduction and Overview. Deck: MU-Bites-
+ Project-Presentation v2\, 12 slides. Source: group chat forwarded by Benja
+ min\, 2 Dec 2026.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
