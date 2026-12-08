@@ -1639,4 +1639,16 @@ DESCRIPTION:Two dates exist for this one deliverable. Group deadline\, stat
  er is all-day with TIME TBC.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-2027-spring-term-start@benjamintia
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:HKMU spring term starts (class times TBC)
+DESCRIPTION:HKMU Registry 2026/2027 undergraduate and sub-degree Academic C
+ alendar\, Spring Term: 11/1 First day of term (13 teaching weeks). Class s
+ tart date also confirmed by student. Personal lesson times and rooms not y
+ et verified.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
