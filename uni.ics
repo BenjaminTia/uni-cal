@@ -1651,4 +1651,17 @@ DESCRIPTION:HKMU Registry 2026/2027 undergraduate and sub-degree Academic C
  et verified.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-remoteapps-service-unavailable-20261209@hkmu
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:HKMU RemoteApps service unavailable from 9 Dec 2026
+CATEGORIES:University Infrastructure
+DESCRIPTION:Source: ITO\, “Urgent System Maintenance of the HKMU RemoteAp
+ ps Service”\, received 9 Dec 2026 15:37 HKT. “HKMU RemoteApps service 
+ is unavailable from 9 December 2026 until further notice.” End date not 
+ stated. No start time is stated; TIME TBC.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
