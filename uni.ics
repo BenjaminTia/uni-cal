@@ -1700,22 +1700,4 @@ DESCRIPTION:Current Notification Slip for Conditions of Stay\, application
  enewal and HKMU visa proof.md
 TRANSP:TRANSPARENT
 END:VEVENT
-BEGIN:VEVENT
-UID:passport-expiry-2027@benjamintia
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:DEADLINE: Philippine passport expires
-DESCRIPTION:Passport issued 14 Feb 2022\, expiry 13 Feb 2027. It governs th
- e dependant visa extension\, since a travel document inside three months o
- f expiry blocks the online extension service. Book the renewal with the Ph
- ilippine Consulate General in Hong Kong before this date. Sources verified
-  10 Dec 2026: HKMU Enrolment Team email of 8 Dec 2026\; GovHK online exten
- sion of stay service (dependants)\, which is unavailable while the remaini
- ng limit of stay is more than four weeks and where the travel document exp
- ires within three months\; Immigration Department guidance that an ordinar
- y dependant applies within four weeks before expiry. Case notes: iCloudDri
- ve/HKMU/Planning/Visa renewal and HKMU visa proof.md
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
