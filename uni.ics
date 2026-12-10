@@ -1700,4 +1700,18 @@ DESCRIPTION:Current Notification Slip for Conditions of Stay\, application
  enewal and HKMU visa proof.md
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:iattend-questionnaire-2026autumn-20261225@uni-cal
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:iAttend Questionnaire 2026 Autumn - response DUE Fri 25 Dec (TIME T
+ BC)
+DESCRIPTION:ALTO Survey <alto_survey@hkmu.edu.hk>\, "[Deadline Extended - H
+ K0 Gift e-voucher for Response] iAttend Questionnaire (For Student) 2026 A
+ utumn"\, received 1 Dec 2026 11:45 HKT. Verbatim: "Please note that the de
+ adline for submission has been extended to 25 December 2026." HK0 gift e-v
+ oucher for a response. Not completed.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
