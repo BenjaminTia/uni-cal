@@ -1714,4 +1714,41 @@ DESCRIPTION:ALTO Survey <alto_survey@hkmu.edu.hk>\, "[Deadline Extended - H
  oucher for a response. Not completed.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKMU Spring course self-enrolment Y3 10:00-17:00
+DTSTART;TZID=Asia/Hong_Kong:20270104T100000
+DTEND;TZID=Asia/Hong_Kong:20270104T170000
+DTSTAMP:20261214T110457Z
+UID:hkmu-spring-2027-y3-self-enrol-20270104@uni-cal
+LOCATION:MyHKMU
+DESCRIPTION:Registry Enrolment Team\, Course Enrolment for the 2027 Spring 
+ Term\, received 14 Dec 2026 11:00 HKT. Year 3 to Year 5: 4 Jan 2027 10:00 
+ a.m. - 5:00 p.m. Only students required to take GE or electives this term 
+ according to their Advice Sheet are eligible. Check pre-assigned courses a
+ gainst the Advice Sheet or individual study plan. Selection and submission
+  are yours.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 2 hours
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HKMU Spring course add/drop window Y3 - closes 22 Jan 17:00
+DTSTART;TZID=Asia/Hong_Kong:20270111T100000
+DTEND;TZID=Asia/Hong_Kong:20270122T170000
+DTSTAMP:20261214T110457Z
+UID:hkmu-spring-2027-add-drop-y3-20270111@uni-cal
+LOCATION:MyHKMU
+DESCRIPTION:Registry Enrolment Team\, Course Enrolment for the 2027 Spring 
+ Term\, received 14 Dec 2026 11:00 HKT. Year 3 to Year 5 direct add or swap
+ : 11 Jan 10:00 a.m. to 22 Jan 5:00 p.m. Retakes\, overload\, beyond normal
+  study period and drops require Application for Add/Drop. Attend until a d
+ rop is approved and recorded. Apply only if needed.
+END:VEVENT
 END:VCALENDAR
