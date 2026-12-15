@@ -1751,4 +1751,16 @@ DESCRIPTION:Registry Enrolment Team\, Course Enrolment for the 2027 Spring
   study period and drops require Application for Add/Drop. Attend until a d
  rop is approved and recorded. Apply only if needed.
 END:VEVENT
+BEGIN:VEVENT
+UID:hkmu-spring-final-record-check-20270201@uni-cal
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:HKMU Spring final enrolment record check - 1 Feb / TIME TBC
+DESCRIPTION:Registry Enrolment Team\, Course Enrolment for the 2027 Spring 
+ Term\, received 14 Dec 2026 11:00 HKT: Final Course Enrolment Record Check
+ ing\, 1 Feb 2027. Review Academic Record and Class Schedule on MyHKMU and 
+ report discrepancies to the Enrolment Team. No time stated.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
