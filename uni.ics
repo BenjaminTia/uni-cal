@@ -1763,4 +1763,18 @@ DESCRIPTION:Registry Enrolment Team\, Course Enrolment for the 2027 Spring
  report discrepancies to the Enrolment Team. No time stated.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:uni1002abw-course-evaluation-20261220@uni-cal
+CATEGORIES:UNI 1002ABW
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:UNI 1002ABW course evaluation - DUE Sun 20 Dec (TIME TBC)
+DESCRIPTION:HKMU Registry regsurvey@hkmu.edu.hk\, Reminder: UNI 1002ABW - S
+ ubmit your course evaluation survey to win a souvenir\, received 18 Dec 20
+ 26 09:15 HKT. Verbatim deadline: on or before 20 December 2026. Voluntary\
+ ; ignore if already submitted. No time stated. Separate course-specific cl
+ osing date from the 6 Dec general survey.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
